@@ -506,11 +506,16 @@ const styles = StyleSheet.create({
     borderRadius: 4,
     alignItems: 'center',
   },
+  headerCellContainer: {
+    marginHorizontal: 2,
+    justifyContent: 'center',
+    alignItems: 'center',
+    minHeight: 60,
+  },
   headerCell: {
     color: '#ffffff',
     fontWeight: 'bold',
     fontSize: 10,
-    marginHorizontal: 2,
     textAlign: 'center',
   },
 });
