@@ -268,23 +268,26 @@ const styles = StyleSheet.create({
     paddingVertical: 4,
   },
   inputContainer: {
-    flex: 1,
     marginHorizontal: 2,
   },
   input: {
     backgroundColor: '#ffffff',
     fontSize: 12,
+    minHeight: 40,
   },
   timestampContainer: {
     flexDirection: 'row',
     alignItems: 'center',
+    width: '100%',
   },
   timestampEditContainer: {
     flexDirection: 'row',
     alignItems: 'center',
+    width: '100%',
   },
   iconBtn: {
     margin: 0,
     padding: 0,
+    marginLeft: -8,
   },
 });
