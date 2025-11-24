@@ -357,36 +357,36 @@ export default function PatientDetailsScreen() {
                 <DataTable>
                   <DataTable.Header>
                     <DataTable.Title style={{ width: 50 }}>S.No</DataTable.Title>
-                    <DataTable.Title style={{ width: 150 }}>Timestamp</DataTable.Title>
-                    <DataTable.Title style={{ width: 120 }}>Trial Device (NV-Core) Reading (°C)</DataTable.Title>
-                    <DataTable.Title style={{ width: 120 }}>Rectal/Oesophageal/Nasal Reading (°C)</DataTable.Title>
-                    <DataTable.Title style={{ width: 120 }}>Body Temperature (°C)</DataTable.Title>
-                    <DataTable.Title style={{ width: 120 }}>Room Temperature (°C)</DataTable.Title>
-                    <DataTable.Title style={{ width: 100 }}>Heart Rate (bpm)</DataTable.Title>
+                    <DataTable.Title style={{ width: 120 }}>Timestamp</DataTable.Title>
+                    <DataTable.Title style={{ width: 100 }}>Trial Device (NV-Core) Reading (°C)</DataTable.Title>
+                    <DataTable.Title style={{ width: 100 }}>Rectal/Oesophageal/Nasal Reading (°C)</DataTable.Title>
+                    <DataTable.Title style={{ width: 100 }}>Body Temperature (°C)</DataTable.Title>
+                    <DataTable.Title style={{ width: 100 }}>Room Temperature (°C)</DataTable.Title>
+                    <DataTable.Title style={{ width: 80 }}>Heart Rate (bpm)</DataTable.Title>
                     <DataTable.Title style={{ width: 80 }}>SpO2 (%)</DataTable.Title>
                     <DataTable.Title style={{ width: 100 }}>BP (mmHg)</DataTable.Title>
-                    <DataTable.Title style={{ width: 150 }}>Medications Given</DataTable.Title>
+                    <DataTable.Title style={{ width: 120 }}>Medications Given</DataTable.Title>
                   </DataTable.Header>
 
                   {vitals.map((vital, index) => (
                     <DataTable.Row key={vital.id}>
                       <DataTable.Cell style={{ width: 50 }}>{index + 1}</DataTable.Cell>
-                      <DataTable.Cell style={{ width: 150 }}>
+                      <DataTable.Cell style={{ width: 120 }}>
                         {formatTimestamp(new Date(vital.timestamp))}
                       </DataTable.Cell>
-                      <DataTable.Cell style={{ width: 120 }}>
+                      <DataTable.Cell style={{ width: 100 }}>
                         {vital.trialDeviceReading || '-'}
                       </DataTable.Cell>
-                      <DataTable.Cell style={{ width: 120 }}>
+                      <DataTable.Cell style={{ width: 100 }}>
                         {vital.probeReading || '-'}
                       </DataTable.Cell>
-                      <DataTable.Cell style={{ width: 120 }}>
+                      <DataTable.Cell style={{ width: 100 }}>
                         {vital.bodyTemperature || '-'}
                       </DataTable.Cell>
-                      <DataTable.Cell style={{ width: 120 }}>
+                      <DataTable.Cell style={{ width: 100 }}>
                         {vital.roomTemperature || '-'}
                       </DataTable.Cell>
-                      <DataTable.Cell style={{ width: 100 }}>
+                      <DataTable.Cell style={{ width: 80 }}>
                         {vital.heartRate || '-'}
                       </DataTable.Cell>
                       <DataTable.Cell style={{ width: 80 }}>
@@ -395,7 +395,7 @@ export default function PatientDetailsScreen() {
                       <DataTable.Cell style={{ width: 100 }}>
                         {vital.bloodPressure || '-'}
                       </DataTable.Cell>
-                      <DataTable.Cell style={{ width: 150 }}>
+                      <DataTable.Cell style={{ width: 120 }}>
                         {vital.medications || '-'}
                       </DataTable.Cell>
                     </DataTable.Row>
