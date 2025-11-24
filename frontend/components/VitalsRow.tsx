@@ -120,12 +120,12 @@ export default function VitalsRow({ timestamp, onUpdate, onDelete, onTimestampCh
               onChangeText={setTimestampInput}
               mode="outlined"
               placeholder="DD/MM/YY HH:MM"
-              style={styles.input}
+              style={[styles.input, { flex: 1 }]}
               dense
             />
             <IconButton
               icon="check"
-              size={16}
+              size={18}
               iconColor="#34c759"
               onPress={handleTimestampSave}
               style={styles.iconBtn}
@@ -137,12 +137,12 @@ export default function VitalsRow({ timestamp, onUpdate, onDelete, onTimestampCh
               value={timestampInput}
               mode="outlined"
               editable={false}
-              style={styles.input}
+              style={[styles.input, { flex: 1 }]}
               dense
             />
             <IconButton
               icon="pencil"
-              size={16}
+              size={18}
               iconColor="#007bff"
               onPress={handleTimestampEdit}
               style={styles.iconBtn}
@@ -151,7 +151,7 @@ export default function VitalsRow({ timestamp, onUpdate, onDelete, onTimestampCh
         )}
       </View>
       
-      <View style={styles.inputContainer}>
+      <View style={[styles.inputContainer, { width: 100 }]}>
         <TextInput
           value={data.trialDeviceReading}
           onChangeText={(value) => handleTemperatureChange('trialDeviceReading', value)}
@@ -164,7 +164,7 @@ export default function VitalsRow({ timestamp, onUpdate, onDelete, onTimestampCh
         />
       </View>
       
-      <View style={styles.inputContainer}>
+      <View style={[styles.inputContainer, { width: 100 }]}>
         <TextInput
           value={data.probeReading}
           onChangeText={(value) => handleTemperatureChange('probeReading', value)}
@@ -177,7 +177,7 @@ export default function VitalsRow({ timestamp, onUpdate, onDelete, onTimestampCh
         />
       </View>
       
-      <View style={styles.inputContainer}>
+      <View style={[styles.inputContainer, { width: 100 }]}>
         <TextInput
           value={data.bodyTemperature}
           onChangeText={(value) => handleTemperatureChange('bodyTemperature', value)}
@@ -190,7 +190,7 @@ export default function VitalsRow({ timestamp, onUpdate, onDelete, onTimestampCh
         />
       </View>
       
-      <View style={styles.inputContainer}>
+      <View style={[styles.inputContainer, { width: 100 }]}>
         <TextInput
           value={data.roomTemperature}
           onChangeText={(value) => handleTemperatureChange('roomTemperature', value)}
@@ -202,7 +202,7 @@ export default function VitalsRow({ timestamp, onUpdate, onDelete, onTimestampCh
         />
       </View>
       
-      <View style={styles.inputContainer}>
+      <View style={[styles.inputContainer, { width: 80 }]}>
         <TextInput
           value={data.heartRate}
           onChangeText={(value) => setData({ ...data, heartRate: value })}
@@ -214,7 +214,7 @@ export default function VitalsRow({ timestamp, onUpdate, onDelete, onTimestampCh
         />
       </View>
       
-      <View style={styles.inputContainer}>
+      <View style={[styles.inputContainer, { width: 80 }]}>
         <TextInput
           value={data.spo2}
           onChangeText={(value) => setData({ ...data, spo2: value })}
@@ -226,7 +226,7 @@ export default function VitalsRow({ timestamp, onUpdate, onDelete, onTimestampCh
         />
       </View>
       
-      <View style={styles.inputContainer}>
+      <View style={[styles.inputContainer, { width: 100 }]}>
         <TextInput
           value={data.bloodPressure}
           onChangeText={(value) => setData({ ...data, bloodPressure: value })}
@@ -237,7 +237,7 @@ export default function VitalsRow({ timestamp, onUpdate, onDelete, onTimestampCh
         />
       </View>
       
-      <View style={styles.inputContainer}>
+      <View style={[styles.inputContainer, { width: 120 }]}>
         <TextInput
           value={data.medications}
           onChangeText={(value) => setData({ ...data, medications: value })}
@@ -248,12 +248,14 @@ export default function VitalsRow({ timestamp, onUpdate, onDelete, onTimestampCh
         />
       </View>
 
-      <IconButton
-        icon="delete"
-        size={20}
-        iconColor="#ff3b30"
-        onPress={onDelete}
-      />
+      <View style={{ width: 50, alignItems: 'center' }}>
+        <IconButton
+          icon="delete"
+          size={20}
+          iconColor="#ff3b30"
+          onPress={onDelete}
+        />
+      </View>
     </View>
   );
 }
