@@ -324,16 +324,36 @@ export default function PatientDetailsScreen() {
               <ScrollView horizontal>
                 <View>
                   <View style={styles.tableHeader}>
-                    <Text style={[styles.headerCell, { width: 120 }]}>Timestamp</Text>
-                    <Text style={[styles.headerCell, { width: 100 }]}>Trial Device{'\n'}(NV-Core){'\n'}Reading (°C)</Text>
-                    <Text style={[styles.headerCell, { width: 100 }]}>Rectal/{'\n'}Oesophageal/{'\n'}Nasal{'\n'}Reading (°C)</Text>
-                    <Text style={[styles.headerCell, { width: 100 }]}>Body{'\n'}Temperature{'\n'}(°C)</Text>
-                    <Text style={[styles.headerCell, { width: 100 }]}>Room{'\n'}Temperature{'\n'}(°C)</Text>
-                    <Text style={[styles.headerCell, { width: 80 }]}>Heart Rate{'\n'}(bpm)</Text>
-                    <Text style={[styles.headerCell, { width: 80 }]}>SpO2{'\n'}(%)</Text>
-                    <Text style={[styles.headerCell, { width: 100 }]}>BP{'\n'}(mmHg)</Text>
-                    <Text style={[styles.headerCell, { width: 120 }]}>Medications{'\n'}Given</Text>
-                    <Text style={[styles.headerCell, { width: 50 }]}>Action</Text>
+                    <View style={[styles.headerCellContainer, { width: 120 }]}>
+                      <Text style={styles.headerCell}>Timestamp</Text>
+                    </View>
+                    <View style={[styles.headerCellContainer, { width: 100 }]}>
+                      <Text style={styles.headerCell}>Trial Device{'\n'}(NV-Core){'\n'}Reading (°C)</Text>
+                    </View>
+                    <View style={[styles.headerCellContainer, { width: 100 }]}>
+                      <Text style={styles.headerCell}>Rectal/{'\n'}Oesophageal/{'\n'}Nasal{'\n'}Reading (°C)</Text>
+                    </View>
+                    <View style={[styles.headerCellContainer, { width: 100 }]}>
+                      <Text style={styles.headerCell}>Body{'\n'}Temperature{'\n'}(°C)</Text>
+                    </View>
+                    <View style={[styles.headerCellContainer, { width: 100 }]}>
+                      <Text style={styles.headerCell}>Room{'\n'}Temperature{'\n'}(°C)</Text>
+                    </View>
+                    <View style={[styles.headerCellContainer, { width: 80 }]}>
+                      <Text style={styles.headerCell}>Heart Rate{'\n'}(bpm)</Text>
+                    </View>
+                    <View style={[styles.headerCellContainer, { width: 80 }]}>
+                      <Text style={styles.headerCell}>SpO2{'\n'}(%)</Text>
+                    </View>
+                    <View style={[styles.headerCellContainer, { width: 100 }]}>
+                      <Text style={styles.headerCell}>BP{'\n'}(mmHg)</Text>
+                    </View>
+                    <View style={[styles.headerCellContainer, { width: 120 }]}>
+                      <Text style={styles.headerCell}>Medications{'\n'}Given</Text>
+                    </View>
+                    <View style={[styles.headerCellContainer, { width: 50 }]}>
+                      <Text style={styles.headerCell}>Action</Text>
+                    </View>
                   </View>
 
                   {newRows.map((row) => (
